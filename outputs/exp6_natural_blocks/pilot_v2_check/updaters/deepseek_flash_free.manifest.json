@@ -1,0 +1,22 @@
+{
+  "backend": "openai",
+  "batch_tag": "pilot_v2_check",
+  "cases_sha256": "6048694bf23bf4cacb206b66176a82fed5d91006c3634d5aaed894f2e7c5059d",
+  "code_sha256": {
+    "atomic_memory/natural_blocks.py": "8293964aaf8deaaef8d03914a6782015e4487a91b831ca4749e2b863bd8f2f3a",
+    "atomic_memory/openai_backend.py": "75be18dda3d7241e03e63784b7a1207ad0befb506f0adc4a6c4e8fe94aa9046e",
+    "scripts/exp6_natural_blocks/run_natural_blocks.py": "f32f70ff9fca45056d575c53eef5153297b90b58d4f8155cf30a0f13668cdc89"
+  },
+  "created_at_utc": "2026-11-25T07:57:19.254548+00:00",
+  "generation_config": {
+    "context_window": 8192,
+    "disable_thinking": true,
+    "max_output_tokens": 512,
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "locator_mode": "free",
+  "provider": "deepseek",
+  "updater_model": "deepseek-flash",
+  "updater_tag": "deepseek_flash_free"
+}

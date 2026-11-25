@@ -1,0 +1,18 @@
+{
+  "backend": "openai",
+  "batch_tag": "formal_g3",
+  "cases_sha256": "58665805f54cd04894cc2d4e9f5ee861900ae418d711d91698feff7653190263",
+  "code_sha256": {
+    "atomic_memory/natural_blocks.py": "8293964aaf8deaaef8d03914a6782015e4487a91b831ca4749e2b863bd8f2f3a",
+    "atomic_memory/openai_backend.py": "75be18dda3d7241e03e63784b7a1207ad0befb506f0adc4a6c4e8fe94aa9046e",
+    "scripts/exp6_natural_blocks/run_natural_blocks.py": "f32f70ff9fca45056d575c53eef5153297b90b58d4f8155cf30a0f13668cdc89"
+  },
+  "disable_thinking": true,
+  "logical_jobs": 550,
+  "provider": "deepseek",
+  "reader_model": "deepseek-flash",
+  "reader_system_prompt": "You read persistent Markdown memory blocks and extract the target person's CURRENT attribute values. Each memory block may contain bullet points for one or multiple different people; scan EVERY memory block and EVERY bullet point carefully for mentions of the target person before deciding an attribute is missing. Use only information explicitly supported for the target person in the provided memory blocks (do not confuse attributes belonging to other people, and do not treat historical, negated, or future/planned statements as current facts). Extract the exact canonical value text for each requested attribute (e.g., city like \"Chicago\", role like \"systems architect\", team like \"Horizon Labs\", device like \"Galaxy S25\", drink like \"oat latte\", hobby like \"rock climbing\"). Phrasings may vary (for example, \"relies on a <device> for daily work\" states the primary work device, and \"assigned to <team>\" states the current project team). Only output \"UNKNOWN\" if the target person truly has no supported current value for that attribute anywhere in the memory blocks. Return strictly one JSON object.",
+  "reader_system_prompt_sha256": "03afe99152b0de2f1a35d2153ad09d2b7ee2e7901e6ffabd1f2db5dc49e4c985",
+  "reader_tag": "deepseek_flash",
+  "unique_inputs": 534
+}

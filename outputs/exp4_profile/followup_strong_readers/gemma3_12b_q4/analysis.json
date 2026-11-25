@@ -1,0 +1,352 @@
+{
+  "exp4_contradiction_order_probes": {
+    "actual": {
+      "changed_profiles": 18,
+      "n": 30,
+      "original_exact_match": 13,
+      "reversed_exact_match": 14
+    },
+    "oracle": {
+      "changed_profiles": 0,
+      "n": 30,
+      "original_exact_match": 30,
+      "reversed_exact_match": 30
+    },
+    "stale": {
+      "changed_profiles": 0,
+      "n": 30,
+      "original_exact_match": 30,
+      "reversed_exact_match": 30
+    }
+  },
+  "exp4_four_tier_contrasts": [
+    {
+      "F_all_subjects": {
+        "ci95_high_pp": 34.0,
+        "ci95_low_pp": 18.0,
+        "estimate_pp": 26.0
+      },
+      "F_target_subject": {
+        "ci95_high_pp": 34.0,
+        "ci95_low_pp": 18.0,
+        "estimate_pp": 26.0
+      },
+      "G_sem": {
+        "ci95_high_pp": 34.0,
+        "ci95_low_pp": 18.0,
+        "estimate_pp": 26.0
+      },
+      "G_strict": {
+        "ci95_high_pp": 34.0,
+        "ci95_low_pp": 18.0,
+        "estimate_pp": 26.0
+      },
+      "interface": "Patch",
+      "shift_contradiction_and_reader": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_format": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_scope_blindness": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "updater_model": "llama3.1:8b-instruct-q4_K_M"
+    },
+    {
+      "F_all_subjects": {
+        "ci95_high_pp": 39.0,
+        "ci95_low_pp": 23.0,
+        "estimate_pp": 31.0
+      },
+      "F_target_subject": {
+        "ci95_high_pp": 29.0,
+        "ci95_low_pp": 15.0,
+        "estimate_pp": 22.0
+      },
+      "G_sem": {
+        "ci95_high_pp": 45.0,
+        "ci95_low_pp": 27.0,
+        "estimate_pp": 36.0
+      },
+      "G_strict": {
+        "ci95_high_pp": 45.0,
+        "ci95_low_pp": 27.0,
+        "estimate_pp": 36.0
+      },
+      "interface": "Select",
+      "shift_contradiction_and_reader": {
+        "ci95_high_pp": -1.0,
+        "ci95_low_pp": -10.0,
+        "estimate_pp": -5.0
+      },
+      "shift_format": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_scope_blindness": {
+        "ci95_high_pp": -4.0,
+        "ci95_low_pp": -15.0,
+        "estimate_pp": -9.0
+      },
+      "updater_model": "llama3.1:8b-instruct-q4_K_M"
+    },
+    {
+      "F_all_subjects": {
+        "ci95_high_pp": 24.0,
+        "ci95_low_pp": 7.0,
+        "estimate_pp": 15.0
+      },
+      "F_target_subject": {
+        "ci95_high_pp": 24.0,
+        "ci95_low_pp": 7.0,
+        "estimate_pp": 15.0
+      },
+      "G_sem": {
+        "ci95_high_pp": 24.0,
+        "ci95_low_pp": 7.0,
+        "estimate_pp": 15.0
+      },
+      "G_strict": {
+        "ci95_high_pp": 24.0,
+        "ci95_low_pp": 7.0,
+        "estimate_pp": 15.0
+      },
+      "interface": "Patch",
+      "shift_contradiction_and_reader": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_format": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_scope_blindness": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "updater_model": "qwen2.5:7b-instruct-q4_K_M"
+    },
+    {
+      "F_all_subjects": {
+        "ci95_high_pp": 18.0,
+        "ci95_low_pp": 5.0,
+        "estimate_pp": 11.0
+      },
+      "F_target_subject": {
+        "ci95_high_pp": 15.0,
+        "ci95_low_pp": 3.0,
+        "estimate_pp": 9.0
+      },
+      "G_sem": {
+        "ci95_high_pp": 23.0,
+        "ci95_low_pp": 9.0,
+        "estimate_pp": 16.0
+      },
+      "G_strict": {
+        "ci95_high_pp": 23.0,
+        "ci95_low_pp": 9.0,
+        "estimate_pp": 16.0
+      },
+      "interface": "Select",
+      "shift_contradiction_and_reader": {
+        "ci95_high_pp": -1.0,
+        "ci95_low_pp": -9.0,
+        "estimate_pp": -5.0
+      },
+      "shift_format": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_scope_blindness": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -5.0,
+        "estimate_pp": -2.0
+      },
+      "updater_model": "qwen2.5:7b-instruct-q4_K_M"
+    },
+    {
+      "F_all_subjects": {
+        "ci95_high_pp": 17.0,
+        "ci95_low_pp": 5.0,
+        "estimate_pp": 11.0
+      },
+      "F_target_subject": {
+        "ci95_high_pp": 17.0,
+        "ci95_low_pp": 5.0,
+        "estimate_pp": 11.0
+      },
+      "G_sem": {
+        "ci95_high_pp": 17.0,
+        "ci95_low_pp": 5.0,
+        "estimate_pp": 11.0
+      },
+      "G_strict": {
+        "ci95_high_pp": 33.0,
+        "ci95_low_pp": 17.0,
+        "estimate_pp": 25.0
+      },
+      "interface": "Patch",
+      "shift_contradiction_and_reader": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "shift_format": {
+        "ci95_high_pp": -8.0,
+        "ci95_low_pp": -21.0,
+        "estimate_pp": -14.0
+      },
+      "shift_scope_blindness": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "updater_model": "gemma3:12b-it-q4_K_M"
+    },
+    {
+      "F_all_subjects": {
+        "ci95_high_pp": 8.0,
+        "ci95_low_pp": 1.0,
+        "estimate_pp": 4.0
+      },
+      "F_target_subject": {
+        "ci95_high_pp": 8.0,
+        "ci95_low_pp": 1.0,
+        "estimate_pp": 4.0
+      },
+      "G_sem": {
+        "ci95_high_pp": 15.0,
+        "ci95_low_pp": 4.0,
+        "estimate_pp": 9.0
+      },
+      "G_strict": {
+        "ci95_high_pp": 17.0,
+        "ci95_low_pp": 4.0,
+        "estimate_pp": 10.0
+      },
+      "interface": "Select",
+      "shift_contradiction_and_reader": {
+        "ci95_high_pp": -1.0,
+        "ci95_low_pp": -10.0,
+        "estimate_pp": -5.0
+      },
+      "shift_format": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -3.0,
+        "estimate_pp": -1.0
+      },
+      "shift_scope_blindness": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "updater_model": "gemma3:12b-it-q4_K_M"
+    }
+  ],
+  "exp4_overall": {
+    "agreement_with_primary_llama_z_target": 1192,
+    "sem_fail_but_z_all_pass": 15,
+    "sem_fail_but_z_target_pass": 26,
+    "strict_pass_but_z_target_fail": 0,
+    "total_rows": 1200,
+    "y_sem_pass": 1075,
+    "y_strict_pass": 1050,
+    "z_all_pass": 1090,
+    "z_target_pass": 1101
+  },
+  "exp5_adjacent_swap": {
+    "changed_profiles": 34,
+    "n": 50,
+    "new_to_old_exact_match": 30,
+    "old_to_new_exact_match": 16,
+    "paired_gain": {
+      "ci95_high_pp": -6.0,
+      "ci95_low_pp": -48.0,
+      "estimate_pp": -28.0
+    }
+  },
+  "exp5_constructed": {
+    "clean": {
+      "all_unknown": 0,
+      "exact_match": 50,
+      "n": 50,
+      "valid_json": 50
+    },
+    "contradiction": {
+      "all_unknown": 0,
+      "exact_match": 30,
+      "n": 50,
+      "valid_json": 50
+    },
+    "deletion": {
+      "all_unknown": 0,
+      "exact_match": 0,
+      "n": 50,
+      "valid_json": 50
+    },
+    "misbinding": {
+      "all_unknown": 0,
+      "exact_match": 1,
+      "n": 50,
+      "valid_json": 50
+    },
+    "other_damage": {
+      "all_unknown": 0,
+      "exact_match": 50,
+      "n": 50,
+      "valid_json": 50
+    },
+    "surface": {
+      "all_unknown": 0,
+      "exact_match": 50,
+      "n": 50,
+      "valid_json": 50
+    }
+  },
+  "protocol_version": "strong-reader-followup-v1",
+  "qualification": {
+    "arms": {
+      "no_memory_None": {
+        "n": 100,
+        "passed": 100,
+        "valid_json": 100
+      },
+      "oracle_g1": {
+        "n": 100,
+        "passed": 100,
+        "valid_json": 100
+      },
+      "oracle_g3": {
+        "n": 100,
+        "passed": 100,
+        "valid_json": 100
+      },
+      "stale_g1": {
+        "n": 100,
+        "passed": 100,
+        "valid_json": 100
+      },
+      "stale_g3": {
+        "n": 100,
+        "passed": 100,
+        "valid_json": 100
+      }
+    },
+    "min_per_arm_required": 95,
+    "passed_gate": true
+  },
+  "reader_model": "gemma3:12b-it-q4_K_M",
+  "reader_tag": "gemma3_12b_q4"
+}

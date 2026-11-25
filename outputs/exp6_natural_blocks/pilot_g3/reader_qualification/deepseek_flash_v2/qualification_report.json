@@ -1,0 +1,51 @@
+{
+  "arms": {
+    "clean_g1": {
+      "accuracy_pct": 100.0,
+      "passed": 50,
+      "total": 50
+    },
+    "clean_g3": {
+      "accuracy_pct": 100.0,
+      "passed": 50,
+      "total": 50
+    },
+    "no_memory_control": {
+      "all_unknown_pct": 100.0,
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "batch_tag": "pilot_g3",
+  "criteria": {
+    "max_grouping_gap_pp": 0.0,
+    "min_clean_acc_pct": 100.0,
+    "required_no_memory_unknown_pct": 100.0
+  },
+  "failed_queries": [],
+  "failed_query_count": 0,
+  "paired_clean_comparison": {
+    "both_fail": 0,
+    "both_pass": 50,
+    "compound_only_pass": 0,
+    "g1_minus_compound_pp": 0.0,
+    "g1_only_pass": 0,
+    "total_paired_queries": 50
+  },
+  "pairing_verification": {
+    "compound_grouping": "g3",
+    "paired_clean_state_checks": 30,
+    "paired_content_verified": true
+  },
+  "qualification_passed": true,
+  "reader_model": "deepseek-flash",
+  "reader_system_prompt_sha256": "03afe99152b0de2f1a35d2153ad09d2b7ee2e7901e6ffabd1f2db5dc49e4c985",
+  "reader_tag": "deepseek_flash_v2",
+  "token_usage": {
+    "input_tokens": 96214,
+    "output_tokens": 2548,
+    "prompt_cache_hit_tokens": 30464,
+    "unique_calls": 109
+  },
+  "uses_batch_manifest_prompt": false
+}

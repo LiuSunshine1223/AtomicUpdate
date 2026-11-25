@@ -1,0 +1,10 @@
+{
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash",
+  "status": "COMPLETE",
+  "total_cache_hit_tokens_all_cached": 209280,
+  "total_input_tokens_all_cached": 542392,
+  "total_output_tokens_all_cached": 26712,
+  "unique_physical_inputs_completed": 1205,
+  "unique_physical_inputs_required": 1205
+}

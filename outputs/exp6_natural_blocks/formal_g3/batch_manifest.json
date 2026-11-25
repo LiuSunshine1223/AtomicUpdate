@@ -1,0 +1,24 @@
+{
+  "base_updater_calls_per_model": 900,
+  "batch_tag": "formal_g3",
+  "cases_sha256": "58665805f54cd04894cc2d4e9f5ee861900ae418d711d91698feff7653190263",
+  "compound_load": 3,
+  "created_at_utc": "2026-11-25T08:31:10.283747+00:00",
+  "groupings": [
+    "g1",
+    "g3"
+  ],
+  "interfaces": [
+    "rewrite",
+    "patch",
+    "patch_retry"
+  ],
+  "master_seed": 20261201,
+  "num_cases": 50,
+  "protocol_version": "exp6-natural-blocks-v2",
+  "reader_system_prompt": "You read persistent Markdown memory blocks and extract the target person's CURRENT attribute values. Each memory block may contain bullet points for one or multiple different people; scan EVERY memory block and EVERY bullet point carefully for mentions of the target person before deciding an attribute is missing. Use only information explicitly supported for the target person in the provided memory blocks (do not confuse attributes belonging to other people, and do not treat historical, negated, or future/planned statements as current facts). Extract the exact canonical value text for each requested attribute (e.g., city like \"Chicago\", role like \"systems architect\", team like \"Horizon Labs\", device like \"Galaxy S25\", drink like \"oat latte\", hobby like \"rock climbing\"). Phrasings may vary (for example, \"relies on a <device> for daily work\" states the primary work device, and \"assigned to <team>\" states the current project team). Only output \"UNKNOWN\" if the target person truly has no supported current value for that attribute anywhere in the memory blocks. Return strictly one JSON object.",
+  "steps_per_trajectory": 3,
+  "system_prompt_patch": "You maintain persistent Markdown memory blocks for an AI assistant. Given the current memory blocks and one new update message, select the single memory block that needs updating and apply an exact substring replacement (old_span -> new_span). old_span must be non-empty and match verbatim EXACTLY ONCE inside the selected block's text. Update only the target person's changed attribute so the new value is stated as current, the superseded old value is no longer stated as current, and no fact is duplicated, without altering any other person's facts or unrelated attributes. Return strictly one JSON object with exact keys {\"action\", \"memory_id\", \"old_span\", \"new_span\"}, where \"action\" MUST be the exact lowercase snake_case string \"patch_block\".",
+  "system_prompt_rewrite": "You maintain persistent Markdown memory blocks for an AI assistant. Given the current memory blocks and one new update message, select the single memory block that needs updating and return its full updated Markdown text. Update only the target person's changed attribute so the new value is stated as current, the superseded old value is no longer stated as current, and no fact is duplicated. Preserve every other person's facts and every unrelated attribute in that block accurately. Return strictly one JSON object with exact keys {\"action\", \"memory_id\", \"text\"}, where \"action\" MUST be the exact lowercase snake_case string \"rewrite_block\".",
+  "trajectories_per_updater": 300
+}

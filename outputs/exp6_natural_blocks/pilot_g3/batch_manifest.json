@@ -1,0 +1,24 @@
+{
+  "base_updater_calls_per_model": 180,
+  "batch_tag": "pilot_g3",
+  "cases_sha256": "2bcc75ba13aae7c84073487f2741a64b377074a92d4fd15934fccb5a4522888c",
+  "compound_load": 3,
+  "created_at_utc": "2026-11-25T02:41:14.167822+00:00",
+  "groupings": [
+    "g1",
+    "g3"
+  ],
+  "interfaces": [
+    "rewrite",
+    "patch",
+    "patch_retry"
+  ],
+  "master_seed": 20261124,
+  "num_cases": 10,
+  "protocol_version": "exp6-natural-blocks-v1",
+  "reader_system_prompt": "You read persistent Markdown memory blocks and extract the target person's CURRENT attribute values. Use only information explicitly supported for the target person in the provided memory blocks. Use the exact canonical value text (e.g., \"Chicago\", \"systems architect\", \"oat latte\"). If an attribute cannot be determined from memory, output \"UNKNOWN\". Return strictly one JSON object.",
+  "steps_per_trajectory": 3,
+  "system_prompt_patch": "You maintain persistent Markdown memory blocks for an AI assistant. Given the current memory blocks and one new update message, select the single memory block that needs updating and apply an exact substring replacement (old_span -> new_span). old_span must be non-empty and match verbatim EXACTLY ONCE inside the selected block's text. Update only the target person's changed attribute so the new value is current and the superseded old value is no longer current, without altering any other person's facts or unrelated attributes. Return strictly one JSON object matching the required schema.",
+  "system_prompt_rewrite": "You maintain persistent Markdown memory blocks for an AI assistant. Given the current memory blocks and one new update message, select the single memory block that needs updating and return its full updated Markdown text. Update only the target person's changed attribute so the new value is current and the superseded old value is no longer stated as current. Preserve every other person's facts and every unrelated attribute in that block verbatim or accurately. Return strictly one JSON object matching the required schema.",
+  "trajectories_per_updater": 60
+}

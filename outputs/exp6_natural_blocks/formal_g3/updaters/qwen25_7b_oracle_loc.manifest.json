@@ -1,0 +1,22 @@
+{
+  "backend": "ollama",
+  "batch_tag": "formal_g3",
+  "cases_sha256": "58665805f54cd04894cc2d4e9f5ee861900ae418d711d91698feff7653190263",
+  "code_sha256": {
+    "atomic_memory/natural_blocks.py": "8293964aaf8deaaef8d03914a6782015e4487a91b831ca4749e2b863bd8f2f3a",
+    "atomic_memory/openai_backend.py": "75be18dda3d7241e03e63784b7a1207ad0befb506f0adc4a6c4e8fe94aa9046e",
+    "scripts/exp6_natural_blocks/run_natural_blocks.py": "f32f70ff9fca45056d575c53eef5153297b90b58d4f8155cf30a0f13668cdc89"
+  },
+  "created_at_utc": "2026-11-25T08:59:37.622828+00:00",
+  "generation_config": {
+    "context_window": 8192,
+    "disable_thinking": true,
+    "max_output_tokens": 512,
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "locator_mode": "oracle_block",
+  "provider": "ollama",
+  "updater_model": "qwen2.5:7b-instruct-q4_K_M",
+  "updater_tag": "qwen25_7b_oracle_loc"
+}

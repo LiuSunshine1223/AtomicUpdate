@@ -1,0 +1,3106 @@
+{
+  "audit_queue_size": 82,
+  "batch_completeness": {
+    "deepseek_flash_free": {
+      "complete": true,
+      "completed_trajectories": 60,
+      "expected_trajectories": 60
+    },
+    "deepseek_flash_oracle_loc": {
+      "complete": true,
+      "completed_trajectories": 60,
+      "expected_trajectories": 60
+    },
+    "gemma3_12b_free": {
+      "complete": true,
+      "completed_trajectories": 60,
+      "expected_trajectories": 60
+    },
+    "llama31_8b_free": {
+      "complete": true,
+      "completed_trajectories": 60,
+      "expected_trajectories": 60
+    }
+  },
+  "batch_tag": "pilot_g3",
+  "both_pass_audit_sample_size": 20,
+  "cells": [
+    {
+      "base_input_tokens": 8916,
+      "base_output_tokens": 435,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 8925,
+      "base_output_tokens": 416,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 8917,
+      "base_output_tokens": 461,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_colocated_final_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10,
+      "z_joint_affected_final_count": 10,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 8916,
+      "base_output_tokens": 435,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 8925,
+      "base_output_tokens": 416,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 8917,
+      "base_output_tokens": 445,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_colocated_final_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10,
+      "z_joint_affected_final_count": 10,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 8596,
+      "base_output_tokens": 401,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 8,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "y_clean_count": 2,
+      "z_cur_ci": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "z_cur_count": 2
+    },
+    {
+      "base_input_tokens": 8609,
+      "base_output_tokens": 420,
+      "colocated_damage_count": 8,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 8,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0
+    },
+    {
+      "base_input_tokens": 8598,
+      "base_output_tokens": 401,
+      "colocated_damage_count": 10,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 10,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_colocated_final_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0,
+      "z_joint_affected_final_count": 0,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 5916,
+      "base_output_tokens": 515,
+      "colocated_damage_count": 0,
+      "contradiction_count": 1,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 5923,
+      "base_output_tokens": 544,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 5914,
+      "base_output_tokens": 513,
+      "colocated_damage_count": 0,
+      "contradiction_count": 1,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 9
+    },
+    {
+      "base_input_tokens": 5916,
+      "base_output_tokens": 521,
+      "colocated_damage_count": 0,
+      "contradiction_count": 1,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 5939,
+      "base_output_tokens": 545,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 5931,
+      "base_output_tokens": 512,
+      "colocated_damage_count": 0,
+      "contradiction_count": 1,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 5596,
+      "base_output_tokens": 671,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0
+    },
+    {
+      "base_input_tokens": 5606,
+      "base_output_tokens": 664,
+      "colocated_damage_count": 10,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 10,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0
+    },
+    {
+      "base_input_tokens": 5595,
+      "base_output_tokens": 672,
+      "colocated_damage_count": 10,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 10,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_colocated_final_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0,
+      "z_joint_affected_final_count": 0,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 9126,
+      "base_output_tokens": 460,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 9135,
+      "base_output_tokens": 431,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 9126,
+      "base_output_tokens": 477,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_colocated_final_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10,
+      "z_joint_affected_final_count": 10,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 9126,
+      "base_output_tokens": 443,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 9135,
+      "base_output_tokens": 435,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 9126,
+      "base_output_tokens": 477,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_colocated_final_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10,
+      "z_joint_affected_final_count": 10,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 8806,
+      "base_output_tokens": 400,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 8,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "y_clean_count": 2,
+      "z_cur_ci": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "z_cur_count": 2
+    },
+    {
+      "base_input_tokens": 8816,
+      "base_output_tokens": 420,
+      "colocated_damage_count": 8,
+      "contradiction_count": 0,
+      "exec_fail_count": 4,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 5,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 8,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "y_clean_count": 1,
+      "z_cur_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "z_cur_count": 6
+    },
+    {
+      "base_input_tokens": 8805,
+      "base_output_tokens": 402,
+      "colocated_damage_count": 4,
+      "contradiction_count": 0,
+      "exec_fail_count": 5,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 2,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 4,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "y_clean_count": 3,
+      "z_colocated_final_count": 6,
+      "z_cur_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "z_cur_count": 5,
+      "z_joint_affected_final_count": 3,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 6126,
+      "base_output_tokens": 507,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 6137,
+      "base_output_tokens": 544,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 6128,
+      "base_output_tokens": 509,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 6126,
+      "base_output_tokens": 507,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 10
+    },
+    {
+      "base_input_tokens": 6137,
+      "base_output_tokens": 544,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 6128,
+      "base_output_tokens": 508,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 10,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 5806,
+      "base_output_tokens": 664,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0
+    },
+    {
+      "base_input_tokens": 5816,
+      "base_output_tokens": 664,
+      "colocated_damage_count": 10,
+      "contradiction_count": 0,
+      "exec_fail_count": 9,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 10,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_cur_ci": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "z_cur_count": 1
+    },
+    {
+      "base_input_tokens": 5805,
+      "base_output_tokens": 664,
+      "colocated_damage_count": 9,
+      "contradiction_count": 0,
+      "exec_fail_count": 10,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 9,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc",
+      "y_clean_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "y_clean_count": 0,
+      "z_colocated_final_count": 1,
+      "z_cur_ci": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "z_cur_count": 0,
+      "z_joint_affected_final_count": 0,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 10252,
+      "base_output_tokens": 390,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 10263,
+      "base_output_tokens": 414,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 10247,
+      "base_output_tokens": 384,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 2,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 9
+    },
+    {
+      "base_input_tokens": 10252,
+      "base_output_tokens": 390,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 10263,
+      "base_output_tokens": 414,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 10247,
+      "base_output_tokens": 384,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 2,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 9
+    },
+    {
+      "base_input_tokens": 9932,
+      "base_output_tokens": 455,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 9944,
+      "base_output_tokens": 468,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 9928,
+      "base_output_tokens": 455,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8,
+      "z_joint_affected_final_count": 7,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 6292,
+      "base_output_tokens": 409,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8
+    },
+    {
+      "base_input_tokens": 6303,
+      "base_output_tokens": 462,
+      "colocated_damage_count": 2,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 2,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 2,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 6287,
+      "base_output_tokens": 411,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 2,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "z_cur_count": 6,
+      "z_joint_affected_final_count": 5,
+      "z_untouched_final_count": 9
+    },
+    {
+      "base_input_tokens": 6292,
+      "base_output_tokens": 409,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 697,
+      "retry_extra_output_tokens": 42,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 1,
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8
+    },
+    {
+      "base_input_tokens": 6303,
+      "base_output_tokens": 462,
+      "colocated_damage_count": 2,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 2,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 2,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 6287,
+      "base_output_tokens": 411,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 2,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 1388,
+      "retry_extra_output_tokens": 94,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 2,
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "z_cur_count": 6,
+      "z_joint_affected_final_count": 5,
+      "z_untouched_final_count": 9
+    },
+    {
+      "base_input_tokens": 5972,
+      "base_output_tokens": 712,
+      "colocated_damage_count": 0,
+      "contradiction_count": 2,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8
+    },
+    {
+      "base_input_tokens": 5997,
+      "base_output_tokens": 721,
+      "colocated_damage_count": 3,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 3,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 3,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 5981,
+      "base_output_tokens": 710,
+      "colocated_damage_count": 0,
+      "contradiction_count": 2,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "z_cur_count": 7,
+      "z_joint_affected_final_count": 6,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 8641,
+      "base_output_tokens": 410,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 8650,
+      "base_output_tokens": 399,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 3,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "y_clean_count": 6,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "z_cur_count": 7
+    },
+    {
+      "base_input_tokens": 8639,
+      "base_output_tokens": 401,
+      "colocated_damage_count": 3,
+      "contradiction_count": 0,
+      "exec_fail_count": 2,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 3,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 3,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "y_clean_count": 5,
+      "z_colocated_final_count": 7,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8,
+      "z_joint_affected_final_count": 5,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 8641,
+      "base_output_tokens": 410,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "y_clean_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 8650,
+      "base_output_tokens": 399,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 2,
+      "other_subject_damage_count": 3,
+      "retry_extra_input_tokens": 919,
+      "retry_extra_output_tokens": 39,
+      "retry_recovered_count": 1,
+      "retry_triggered_count": 1,
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "y_clean_count": 6,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "z_cur_count": 7
+    },
+    {
+      "base_input_tokens": 8639,
+      "base_output_tokens": 401,
+      "colocated_damage_count": 3,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 3,
+      "n": 10,
+      "needs_manual_audit_count": 2,
+      "other_subject_damage_count": 3,
+      "retry_extra_input_tokens": 1842,
+      "retry_extra_output_tokens": 92,
+      "retry_recovered_count": 1,
+      "retry_triggered_count": 2,
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "y_clean_count": 5,
+      "z_colocated_final_count": 7,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8,
+      "z_joint_affected_final_count": 5,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 8371,
+      "base_output_tokens": 468,
+      "colocated_damage_count": 0,
+      "contradiction_count": 1,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "y_clean_count": 8,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8
+    },
+    {
+      "base_input_tokens": 8412,
+      "base_output_tokens": 476,
+      "colocated_damage_count": 2,
+      "contradiction_count": 2,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 2,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 2,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 70.0,
+        "estimate_pp": 90.0
+      },
+      "z_cur_count": 9
+    },
+    {
+      "base_input_tokens": 8426,
+      "base_output_tokens": 491,
+      "colocated_damage_count": 2,
+      "contradiction_count": 3,
+      "exec_fail_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 2,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 40.0,
+        "estimate_pp": 70.0
+      },
+      "y_clean_count": 7,
+      "z_colocated_final_count": 9,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 50.0,
+        "estimate_pp": 80.0
+      },
+      "z_cur_count": 8,
+      "z_joint_affected_final_count": 8,
+      "z_untouched_final_count": 10
+    },
+    {
+      "base_input_tokens": 5641,
+      "base_output_tokens": 403,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 4,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "y_clean_count": 5,
+      "z_cur_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "z_cur_count": 5
+    },
+    {
+      "base_input_tokens": 5648,
+      "base_output_tokens": 406,
+      "colocated_damage_count": 5,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 3,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 6,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "y_clean_count": 3,
+      "z_cur_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "z_cur_count": 5
+    },
+    {
+      "base_input_tokens": 5639,
+      "base_output_tokens": 401,
+      "colocated_damage_count": 4,
+      "contradiction_count": 0,
+      "exec_fail_count": 3,
+      "grouping": "g3",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 6,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "y_clean_count": 3,
+      "z_colocated_final_count": 5,
+      "z_cur_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "z_cur_count": 3,
+      "z_joint_affected_final_count": 2,
+      "z_untouched_final_count": 9
+    },
+    {
+      "base_input_tokens": 5641,
+      "base_output_tokens": 403,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 5,
+      "retry_extra_input_tokens": 621,
+      "retry_extra_output_tokens": 42,
+      "retry_recovered_count": 1,
+      "retry_triggered_count": 1,
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "y_clean_count": 5,
+      "z_cur_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "z_cur_count": 5
+    },
+    {
+      "base_input_tokens": 5649,
+      "base_output_tokens": 406,
+      "colocated_damage_count": 5,
+      "contradiction_count": 0,
+      "exec_fail_count": 1,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 3,
+      "n": 10,
+      "needs_manual_audit_count": 1,
+      "other_subject_damage_count": 6,
+      "retry_extra_input_tokens": 627,
+      "retry_extra_output_tokens": 56,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 1,
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "y_clean_count": 3,
+      "z_cur_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "z_cur_count": 5
+    },
+    {
+      "base_input_tokens": 5640,
+      "base_output_tokens": 401,
+      "colocated_damage_count": 4,
+      "contradiction_count": 0,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 10,
+      "needs_manual_audit_count": 2,
+      "other_subject_damage_count": 6,
+      "retry_extra_input_tokens": 1241,
+      "retry_extra_output_tokens": 99,
+      "retry_recovered_count": 2,
+      "retry_triggered_count": 2,
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "y_clean_count": 3,
+      "z_colocated_final_count": 5,
+      "z_cur_ci": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "z_cur_count": 3,
+      "z_joint_affected_final_count": 2,
+      "z_untouched_final_count": 8
+    },
+    {
+      "base_input_tokens": 5371,
+      "base_output_tokens": 723,
+      "colocated_damage_count": 0,
+      "contradiction_count": 3,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "y_clean_count": 5,
+      "z_cur_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "z_cur_count": 6
+    },
+    {
+      "base_input_tokens": 5418,
+      "base_output_tokens": 758,
+      "colocated_damage_count": 5,
+      "contradiction_count": 6,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 4,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 5,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "y_clean_count": 2,
+      "z_cur_ci": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "z_cur_count": 5
+    },
+    {
+      "base_input_tokens": 5481,
+      "base_output_tokens": 735,
+      "colocated_damage_count": 6,
+      "contradiction_count": 4,
+      "exec_fail_count": 0,
+      "grouping": "g3",
+      "interface": "rewrite",
+      "masked_defect_count": 4,
+      "n": 10,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 6,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free",
+      "y_clean_ci": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "y_clean_count": 2,
+      "z_colocated_final_count": 5,
+      "z_cur_ci": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 30.0,
+        "estimate_pp": 60.0
+      },
+      "z_cur_count": 6,
+      "z_joint_affected_final_count": 3,
+      "z_untouched_final_count": 10
+    }
+  ],
+  "compound_load": 3,
+  "num_cases": 10,
+  "paired_grouping_contrasts": [
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "patch",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "rewrite",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "rewrite",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "rewrite",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "interface": "patch",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "interface": "patch",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "rewrite",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 90.0,
+        "ci95_low_pp": 10.0,
+        "estimate_pp": 50.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 40.0
+      },
+      "interface": "rewrite",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "interface": "rewrite",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_oracle_loc"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "interface": "patch",
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "rewrite",
+      "step_id": "s1",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 10.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 20.0,
+        "ci95_low_pp": -40.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "rewrite",
+      "step_id": "s2",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 10.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -40.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 40.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 10.0
+      },
+      "interface": "rewrite",
+      "step_id": "s3",
+      "updater_tag": "gemma3_12b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 70.0,
+        "ci95_low_pp": 10.0,
+        "estimate_pp": 40.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 70.0,
+        "ci95_low_pp": 10.0,
+        "estimate_pp": 40.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 20.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -50.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "patch",
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "interface": "patch",
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 70.0,
+        "ci95_low_pp": 10.0,
+        "estimate_pp": 40.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 70.0,
+        "ci95_low_pp": 10.0,
+        "estimate_pp": 40.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 20.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 30.0,
+        "ci95_low_pp": -50.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 30.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 60.0,
+        "ci95_low_pp": -20.0,
+        "estimate_pp": 20.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 70.0,
+        "ci95_low_pp": -10.0,
+        "estimate_pp": 30.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -30.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "rewrite",
+      "step_id": "s1",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 70.0,
+        "ci95_low_pp": 10.0,
+        "estimate_pp": 40.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 20.0,
+        "ci95_low_pp": -40.0,
+        "estimate_pp": -10.0
+      },
+      "interface": "rewrite",
+      "step_id": "s2",
+      "updater_tag": "llama31_8b_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 50.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 20.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 80.0,
+        "ci95_low_pp": 20.0,
+        "estimate_pp": 50.0
+      },
+      "contrast": "g1_minus_g3",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -60.0,
+        "estimate_pp": -30.0
+      },
+      "interface": "rewrite",
+      "step_id": "s3",
+      "updater_tag": "llama31_8b_free"
+    }
+  ],
+  "protocol_version": "exp6-natural-blocks-v1",
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash",
+  "role_designation": "primary_g3",
+  "subsequent_downstream_failure_association": {
+    "clean_step_t_count": 316,
+    "clean_subsequent_downstream_fail_count": 53,
+    "clean_subsequent_downstream_fail_pct": 16.77,
+    "interpretation_note": "Observational conditional association on sequential trajectories; causal attribution requires counterfactual intermediate-state repair.",
+    "masked_defect_step_t_count": 36,
+    "masked_subsequent_downstream_fail_count": 24,
+    "masked_subsequent_downstream_fail_pct": 66.67
+  }
+}

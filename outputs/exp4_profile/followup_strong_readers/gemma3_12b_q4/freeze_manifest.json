@@ -1,0 +1,44 @@
+{
+  "backend": "ollama",
+  "code_sha256": {
+    "atomic_memory/openai_backend.py": "bbf42dc10533a78a9f812a00f52eee3e4b4513adcdb0ccb9e3b7f72bfd5552eb",
+    "atomic_memory/semantic_endpoint.py": "851e5d5c67e0b5c764d7ea70249be4ec543f999f8f28530bced3d476d2314261",
+    "scripts/exp4_profile/followup_strong_readers/run_strong_readers.py": "d26cb3e3824a516e3256e9ff6c0da57ffa711af703aae20d7387be9c152a5f50"
+  },
+  "created_at_utc": "2026-11-25T02:41:13.838721+00:00",
+  "generation_config": {
+    "context_window": 8192,
+    "disable_thinking": true,
+    "max_output_tokens": 96,
+    "model": "gemma3:12b-it-q4_K_M",
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "logical_rows": 3430,
+  "model_snapshot": {
+    "backend": "ollama",
+    "model": "gemma3:12b-it-q4_K_M",
+    "provider": "ollama"
+  },
+  "plan_sha256": "a879d8f09ac067251ea7d18380096495d37256361f2332700c5aabe593b64736",
+  "protocol_version": "strong-reader-followup-v1",
+  "provider": "ollama",
+  "reader_model": "gemma3:12b-it-q4_K_M",
+  "reader_tag": "gemma3_12b_q4",
+  "source_hashes": {
+    "exp4_actual_reader_plan.jsonl": "992294bdacee37c14479d655c5ed15a243ea93da6065086cb8c815deb792a323",
+    "exp4_freeze_manifest.json": "f136f266033bb0e4a3e7f08790f7fdeb9828cb1bcadc2fc0d77c165346459908",
+    "exp4_reader_control_plan.jsonl": "dfc4cc55e4caf893be0634a0203d5aae5a9f84ab227dc9d348ac2c59401cf756",
+    "exp5_order_check_reader_plan.jsonl": "74ef0b5c86265084dc332e8ba5120013853a4940b71a022e79d3ef54541cb8a8",
+    "exp5_reader_plan.jsonl": "80eaa553666d8743b5a063acca1bb96d2cc88dc5d6345783f23ae71f1ba46242"
+  },
+  "stage_counts": {
+    "control": 500,
+    "exp4_order_probe": 180,
+    "exp4_other": 1200,
+    "exp4_target": 1200,
+    "exp5_constructed": 300,
+    "exp5_swap": 50
+  },
+  "unique_physical_inputs": 1205
+}
