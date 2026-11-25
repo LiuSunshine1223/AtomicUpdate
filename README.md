@@ -6,17 +6,19 @@ The project studies how fact grouping and edit interfaces affect LLM memory upda
 
 ## Study design
 
-Each memory contains six facts about two fictional subjects, with three attributes per subject. An update changes one current fact while the remaining facts and unit structure are checked.
+In Study 1, each memory contains six facts about two fictional subjects, with three attributes per subject. An update changes one current fact while the remaining facts and unit structure are checked.
 
 - **Strict state endpoint (Y):** action legality, execution success, target correctness, preservation of protected facts, sentence grammar, and memory structure. The constructed-state study holds legality and execution successful and evaluates the state-content and representation-contract components.
 - **Profile endpoint (Z):** exact matching of the queried subject's three returned attributes against the reference profile.
 - **Explanatory audits:** queried-state completeness, competing current values, answer support, reader sensitivity, and presentation-order sensitivity.
 
+Study 2 uses Markdown memories with 18 facts about six fictional subjects and three successive updates. It pairs one-fact and three-fact blocks and compares Rewrite, Patch, and Patch with one retry under free and oracle block selection.
+
 ## Repository layout
 
 | Path | Contents |
 | --- | --- |
-| atomic_memory/ | Case construction, update execution, Ollama backend, reader interface, audits, paths, and offline verification |
+| atomic_memory/ | Case construction, update execution, Ollama and OpenAI-compatible backends, reader interface, audits, paths, and offline verification |
 | scripts/ | Experiment builders, model runners, and analyses |
 | outputs/ | Cases, plans, responses, scores, analyses, protocols, and record manifests |
 | plot/ | Figure-generation code and shared styling |
@@ -30,7 +32,7 @@ Each memory contains six facts about two fictional subjects, with three attribut
 
 ## Reproduce saved results
 
-Run from the project root with Python 3.9+. Install the dependencies, then verify the saved records. Offline verification does not require Ollama or model weights.
+Run from the project root with Python 3.9+. Install the dependencies, then verify the saved records. Offline verification uses saved responses and requires no model service or API key. On Ubuntu and WSL2, install Python's venv support (the python3-venv package), then create a project virtual environment with `python3 -m venv .venv` and activate it with `source .venv/bin/activate` before installing dependencies.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -45,6 +47,12 @@ python -B scripts/exp4_profile/analyze_profile_audit.py --check
 python -B scripts/exp4_profile/followup/reader_followup.py analyze --check
 python -B scripts/exp5_validation/analyze_validation.py --check
 python -B scripts/exp5_validation/order_check.py --check
+# The following five checks require the follow-up record directories listed below.
+python -B scripts/exp4_profile/analyze_semantic_tier.py --check
+python -B scripts/exp4_profile/followup_strong_readers/run_strong_readers.py analyze --reader-tag deepseek_flash --check
+python -B scripts/exp4_profile/followup_strong_readers/run_strong_readers.py analyze --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_natural_blocks.py qualify-reader --batch-tag formal_g3 --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_natural_blocks.py analyze --batch-tag formal_g3 --reader-tag deepseek_flash --check
 ```
 
 On Linux or macOS, use `unset ATOMICUPDATE_OUTPUT_ROOT` in place of `Remove-Item`; the Python commands are identical. `--check` recomputes analyses in memory and verifies saved values, counts, and input hashes without model calls or file writes. The final analysis summary reports `files_written: 0`.
@@ -62,21 +70,24 @@ The same experiment directory names are used under `scripts/` and `outputs/`.
 | exp4_profile/followup/ | Query audit, second reader, order probes, and controls | 2,060 logical rows; 605 additional unique responses |
 | exp5_validation/ | Clean, surface wording, contradiction, deletion, misbinding, and other-subject damage | 50 independent cases x 6 variants; 300 reader calls |
 | exp5_validation/order_check/ | Adjacent new/old assertion swap | 50 pairs from experiment 5; 50 additional reader calls |
+| exp6_natural_blocks/ | Paired Markdown blocks, sequential edits, and reader qualification | 50 cases and 2,400 trajectories in the formal batch |
 | preparation/ | Integration gate, candidate-selection controls, and extraction calibration | dev, selection, and calibration evidence |
 
 The four updater studies contain 3,720 calls over 90 distinct cases; experiment 2 reuses experiment 1's cases. Constructed validation and the adjacent-swap check contain 350 reader calls over the same 50 constructed cases. Batches retain their own protocols and denominators.
 
 The integration gate precedes the baseline. Candidate-selection controls and direct-extraction calibration establish the reader interface; the main profile study then uses fresh cases. Its stage order is build, reader controls, updater execution, profile readout, and analysis. The follow-up and constructed-state stages each require their own freeze before new observations.
 
-Each target and condition starts from its own copy of the original memory. Whole-case bootstrap resampling keeps both targets and repeated conditions together. Reader caching reduces physical calls while retaining all logical rows. Failure labels can overlap; cost summaries describe tokens and generation latency, with no retrieval-cost measurement.
+In the single-update experiments, each target and condition starts from its own copy of the original memory. In Study 2, each trajectory starts from its assigned representation, and each edit receives the state produced by the preceding step. Whole-case bootstrap resampling keeps both targets and repeated conditions together. Reader caching reduces physical calls while retaining all logical rows. Failure labels can overlap; cost summaries describe tokens and generation latency, with no retrieval-cost measurement.
 
 ## Experimental records
 
-Records are provided under `outputs/`. Transport metadata uses the generic local loopback address `http://127.0.0.1:11434` for publication. Corresponding protocol fingerprints and dependent file-hash references were recomputed for the distributed records. Model inputs, raw responses, scores, model digests, generation settings, and experimental counts are preserved.
+Records are provided under `outputs/`. Ollama transport metadata uses the generic local loopback address `http://127.0.0.1:11434` for publication. Corresponding protocol fingerprints and dependent file-hash references were recomputed for the distributed records. Model inputs, raw responses, scores, model digests, generation settings, and experimental counts are preserved.
 
 The main profile study contains 1,050/1,200 strict passes and 1,103/1,200 primary-reader exact matches, including 53 strict-fail / exact-match rows. The query audit covers all 1,200 states; 27 are not fully scorable under the canonical parser. Grammar relaxation is reported separately as post-hoc sensitivity analysis.
 
 The second reader scores 94/100 on the stale-g3 control, below its 95/100 gate, so its analyses remain exploratory. Constructed contradictions yield 6/50 exact matches in New-to-Old order and 42/50 after an adjacent Old-to-New swap; both states remain contradictory. Exact matching does not establish global correctness or unique, noncontradictory support. Findings are limited to the recorded synthetic tasks, models, reader, and constructions.
+
+The semantic endpoint and additional reader records are under `outputs/exp4_profile/semantic_tier/` and `outputs/exp4_profile/followup_strong_readers/`. The formal sequential-edit batch is under `outputs/exp6_natural_blocks/formal_g3/`, with paired reader qualification, raw updater and reader responses, and audit records. The `pilot_g3` and `pilot_v2_check` directories preserve the pilot runs under their recorded protocols.
 
 ## Figures
 
