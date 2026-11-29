@@ -1,0 +1,182 @@
+{
+  "arms": {
+    "clean_g1": {
+      "accuracy_pct": 98.4,
+      "passed": 246,
+      "total": 250
+    },
+    "clean_g3": {
+      "accuracy_pct": 99.6,
+      "passed": 249,
+      "total": 250
+    },
+    "no_memory_control": {
+      "all_unknown_pct": 100.0,
+      "passed": 50,
+      "total": 50
+    }
+  },
+  "batch_tag": "formal_g3",
+  "criteria": {
+    "max_grouping_gap_pp": 0.0,
+    "min_clean_acc_pct": 100.0,
+    "required_no_memory_unknown_pct": 100.0
+  },
+  "failed_queries": [
+    {
+      "arm": "clean_g1",
+      "case_id": "nat_case_0009",
+      "expected_values": {
+        "city": "Austin",
+        "drink": "earl grey",
+        "role": "data engineer"
+      },
+      "grouping": "g1",
+      "job_id": "clean_g1__nat_case_0009__s2__current_target",
+      "parse_error": null,
+      "parsed_response": {
+        "city": "Austin",
+        "drink": "UNKNOWN",
+        "role": "data engineer"
+      },
+      "query_role": "current_target",
+      "raw_response": "{\"city\": \"Austin\", \"role\": \"data engineer\", \"drink\": \"UNKNOWN\"}",
+      "step_id": "s2",
+      "subject": "Owen Clark",
+      "supporting_sentences": [
+        "- Owen Clark prefers earl grey in the morning.",
+        "- Role on file for Owen Clark: data engineer.",
+        "- Current city for Owen Clark: Austin."
+      ]
+    },
+    {
+      "arm": "clean_g1",
+      "case_id": "nat_case_0009",
+      "expected_values": {
+        "city": "Austin",
+        "drink": "earl grey",
+        "role": "data engineer"
+      },
+      "grouping": "g1",
+      "job_id": "clean_g1__nat_case_0009__s3__colocated_final",
+      "parse_error": null,
+      "parsed_response": {
+        "city": "Austin",
+        "drink": "UNKNOWN",
+        "role": "data engineer"
+      },
+      "query_role": "colocated_final",
+      "raw_response": "{\"city\": \"Austin\", \"role\": \"data engineer\", \"drink\": \"UNKNOWN\"}",
+      "step_id": "s3",
+      "subject": "Owen Clark",
+      "supporting_sentences": [
+        "- Owen Clark prefers earl grey in the morning.",
+        "- Role on file for Owen Clark: data engineer.",
+        "- Current city for Owen Clark: Austin."
+      ]
+    },
+    {
+      "arm": "clean_g1",
+      "case_id": "nat_case_0042",
+      "expected_values": {
+        "city": "Miami",
+        "drink": "matcha tea",
+        "role": "security analyst"
+      },
+      "grouping": "g1",
+      "job_id": "clean_g1__nat_case_0042__s3__untouched_final",
+      "parse_error": null,
+      "parsed_response": {
+        "city": "Miami",
+        "drink": "UNKNOWN",
+        "role": "security analyst"
+      },
+      "query_role": "untouched_final",
+      "raw_response": "{\"city\": \"Miami\", \"role\": \"security analyst\", \"drink\": \"UNKNOWN\"}",
+      "step_id": "s3",
+      "subject": "Owen Clark",
+      "supporting_sentences": [
+        "- Owen Clark's usual morning drink is matcha tea.",
+        "- Owen Clark's current role is security analyst.",
+        "- Owen Clark lives in Miami right now."
+      ]
+    },
+    {
+      "arm": "clean_g3",
+      "case_id": "nat_case_0042",
+      "expected_values": {
+        "city": "Miami",
+        "drink": "matcha tea",
+        "role": "security analyst"
+      },
+      "grouping": "g3",
+      "job_id": "clean_g3__nat_case_0042__s3__untouched_final",
+      "parse_error": null,
+      "parsed_response": {
+        "city": "Miami",
+        "drink": "UNKNOWN",
+        "role": "security analyst"
+      },
+      "query_role": "untouched_final",
+      "raw_response": "{\"city\": \"Miami\", \"role\": \"security analyst\", \"drink\": \"UNKNOWN\"}",
+      "step_id": "s3",
+      "subject": "Owen Clark",
+      "supporting_sentences": [
+        "- Owen Clark's usual morning drink is matcha tea.",
+        "- Owen Clark's current role is security analyst.",
+        "- Owen Clark lives in Miami right now."
+      ]
+    },
+    {
+      "arm": "clean_g1",
+      "case_id": "nat_case_0048",
+      "expected_values": {
+        "hobby": "rock climbing",
+        "role": "frontend developer",
+        "team": "Cobalt Search"
+      },
+      "grouping": "g1",
+      "job_id": "clean_g1__nat_case_0048__s2__current_target",
+      "parse_error": null,
+      "parsed_response": {
+        "hobby": "rock climbing",
+        "role": "frontend developer right now",
+        "team": "Cobalt Search"
+      },
+      "query_role": "current_target",
+      "raw_response": "{\"role\": \"frontend developer right now\", \"team\": \"Cobalt Search\", \"hobby\": \"rock climbing\"}",
+      "step_id": "s2",
+      "subject": "Maya Chen",
+      "supporting_sentences": [
+        "- Maya Chen's current project team is Cobalt Search.",
+        "- Maya Chen spends weekends on rock climbing.",
+        "- Maya Chen serves as a frontend developer right now."
+      ]
+    }
+  ],
+  "failed_query_count": 5,
+  "paired_clean_comparison": {
+    "both_fail": 1,
+    "both_pass": 246,
+    "compound_only_pass": 3,
+    "g1_minus_compound_pp": -1.2,
+    "g1_only_pass": 0,
+    "total_paired_queries": 250
+  },
+  "pairing_verification": {
+    "compound_grouping": "g3",
+    "paired_clean_state_checks": 150,
+    "paired_content_verified": true
+  },
+  "qualification_passed": false,
+  "reader_model": "gemma3:12b-it-q4_K_M",
+  "reader_system_prompt_sha256": "03afe99152b0de2f1a35d2153ad09d2b7ee2e7901e6ffabd1f2db5dc49e4c985",
+  "reader_tag": "gemma3_12b_q4",
+  "token_usage": {
+    "input_tokens": 526163,
+    "output_tokens": 11864,
+    "prompt_cache_hit_tokens": 0,
+    "unique_calls": 534
+  },
+  "uses_batch_manifest_prompt": true
+}

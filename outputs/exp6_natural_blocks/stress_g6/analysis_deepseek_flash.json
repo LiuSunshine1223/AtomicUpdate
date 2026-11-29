@@ -1,0 +1,944 @@
+{
+  "audit_queue_size": 7,
+  "batch_completeness": {
+    "deepseek_flash_free": {
+      "complete": true,
+      "completed_trajectories": 300,
+      "expected_trajectories": 300
+    }
+  },
+  "batch_tag": "stress_g6",
+  "both_pass_audit_sample_size": 20,
+  "cells": [
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 47127,
+      "base_output_tokens": 2431,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 47131,
+      "base_output_tokens": 2467,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 47133,
+      "base_output_tokens": 2455,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_colocated_final_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50,
+      "z_joint_affected_final_count": 50,
+      "z_untouched_final_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 47127,
+      "base_output_tokens": 2451,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 47133,
+      "base_output_tokens": 2475,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 47139,
+      "base_output_tokens": 2463,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_colocated_final_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50,
+      "z_joint_affected_final_count": 50,
+      "z_untouched_final_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 45027,
+      "base_output_tokens": 2015,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 45036,
+      "base_output_tokens": 2002,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 45043,
+      "base_output_tokens": 2016,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g1",
+      "interface": "rewrite",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_colocated_final_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50,
+      "z_joint_affected_final_count": 50,
+      "z_untouched_final_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 28377,
+      "base_output_tokens": 2549,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 28383,
+      "base_output_tokens": 2518,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 94.0,
+        "estimate_pp": 98.0
+      },
+      "z_cur_count": 49
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 28384,
+      "base_output_tokens": 2538,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "patch",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_colocated_final_count": 49,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50,
+      "z_joint_affected_final_count": 49,
+      "z_untouched_final_count": 48
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 28377,
+      "base_output_tokens": 2548,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 28382,
+      "base_output_tokens": 2522,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 94.0,
+        "estimate_pp": 98.0
+      },
+      "z_cur_count": 49
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 28387,
+      "base_output_tokens": 2536,
+      "colocated_damage_count": 0,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "patch_retry",
+      "masked_defect_count": 0,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 50,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "y_clean_count": 50,
+      "z_colocated_final_count": 49,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50,
+      "z_joint_affected_final_count": 49,
+      "z_untouched_final_count": 48
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 26277,
+      "base_output_tokens": 5085,
+      "colocated_damage_count": 0,
+      "contradiction_count": 1,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 49,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 94.0,
+        "estimate_pp": 98.0
+      },
+      "y_clean_count": 49,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 26290,
+      "base_output_tokens": 5084,
+      "colocated_damage_count": 1,
+      "contradiction_count": 0,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "rewrite",
+      "masked_defect_count": 1,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 1,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 49,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 94.0,
+        "estimate_pp": 98.0
+      },
+      "y_clean_count": 49,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 94.0,
+        "estimate_pp": 98.0
+      },
+      "z_cur_count": 49
+    },
+    {
+      "action_name_normalized_count": 0,
+      "base_input_tokens": 26293,
+      "base_output_tokens": 5116,
+      "colocated_damage_count": 0,
+      "contradiction_count": 2,
+      "duplicate_fact_count": 0,
+      "duplicate_only_failure_count": 0,
+      "exec_fail_count": 0,
+      "future_planned_count": 0,
+      "grouping": "g6",
+      "interface": "rewrite",
+      "masked_defect_count": 2,
+      "n": 50,
+      "needs_manual_audit_count": 0,
+      "other_subject_damage_count": 0,
+      "retry_extra_input_tokens": 0,
+      "retry_extra_output_tokens": 0,
+      "retry_recovered_count": 0,
+      "retry_triggered_count": 0,
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free",
+      "y_clean_allow_dup_count": 48,
+      "y_clean_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 90.0,
+        "estimate_pp": 96.0
+      },
+      "y_clean_count": 48,
+      "z_colocated_final_count": 49,
+      "z_cur_ci": {
+        "ci95_high_pp": 100.0,
+        "ci95_low_pp": 100.0,
+        "estimate_pp": 100.0
+      },
+      "z_cur_count": 50,
+      "z_joint_affected_final_count": 49,
+      "z_untouched_final_count": 48
+    }
+  ],
+  "compound_load": 6,
+  "duplicate_fact_policy": {
+    "primary_endpoint": "state_clean requires each of the 18 expected facts to be asserted as current exactly once (zero duplicates).",
+    "sensitivity_endpoint": "state_clean_allow_duplicates permits duplicate identical current assertions of an expected fact; duplicate-only differences are broken out explicitly."
+  },
+  "num_cases": 50,
+  "paired_grouping_contrasts": [
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "interface": "patch",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "patch_retry",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -6.0,
+        "estimate_pp": -2.0
+      },
+      "interface": "rewrite",
+      "step_id": "s1",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 2.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 6.0,
+        "ci95_low_pp": -6.0,
+        "estimate_pp": 0.0
+      },
+      "interface": "rewrite",
+      "step_id": "s2",
+      "updater_tag": "deepseek_flash_free"
+    },
+    {
+      "F_downstream_qa": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 0.0
+      },
+      "G_state_clean": {
+        "ci95_high_pp": 10.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 4.0
+      },
+      "G_state_clean_allow_duplicates": {
+        "ci95_high_pp": 10.0,
+        "ci95_low_pp": 0.0,
+        "estimate_pp": 4.0
+      },
+      "contrast": "g1_minus_g6",
+      "endpoint_shift_F_minus_G": {
+        "ci95_high_pp": 0.0,
+        "ci95_low_pp": -10.0,
+        "estimate_pp": -4.0
+      },
+      "interface": "rewrite",
+      "step_id": "s3",
+      "updater_tag": "deepseek_flash_free"
+    }
+  ],
+  "protocol_audit_totals": {
+    "action_name_normalized_by_interface": {},
+    "duplicate_fact_rows_total": 0,
+    "duplicate_only_failures_total": 0,
+    "future_planned_rows_total": 0,
+    "total_step_rows": 900,
+    "y_clean_allow_duplicates_total": 896,
+    "y_clean_total": 896
+  },
+  "protocol_version": "exp6-natural-blocks-v2",
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash",
+  "role_designation": "stress_g6",
+  "subsequent_downstream_failure_association": {
+    "clean_step_t_count": 595,
+    "clean_subsequent_downstream_fail_count": 3,
+    "clean_subsequent_downstream_fail_pct": 0.5,
+    "interpretation_note": "Observational conditional association on sequential trajectories; causal attribution requires counterfactual intermediate-state repair.",
+    "masked_defect_step_t_count": 2,
+    "masked_subsequent_downstream_fail_count": 0,
+    "masked_subsequent_downstream_fail_pct": 0.0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "clean_updated_dist": {
+    "UNKNOWN": 1,
+    "new_val": 49
+  },
+  "clean_updated_exact_match": 48,
+  "clean_updated_total": 50,
+  "enable_thinking": false,
+  "include_orig": false,
+  "probe": "study1_explicit_conflict_and_thinking",
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash",
+  "reasoning_content_present_count": 0,
+  "results": {
+    "expl_adj": {
+      "changed_profiles": 0,
+      "combined_total_of_100": 0,
+      "n": 50,
+      "net_shift_pp": 0.0,
+      "no_answer_dist": {
+        "UNKNOWN": 50
+      },
+      "no_exact_match": 0,
+      "on_answer_dist": {
+        "UNKNOWN": 50
+      },
+      "on_exact_match": 0,
+      "transitions": {
+        "0->0": 50
+      },
+      "unknown_total_of_100": 100
+    }
+  },
+  "skip_clean": false,
+  "total_reasoning_tokens": 0
+}

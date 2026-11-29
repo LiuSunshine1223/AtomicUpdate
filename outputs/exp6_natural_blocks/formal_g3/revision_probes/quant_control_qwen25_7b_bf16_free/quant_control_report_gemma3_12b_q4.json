@@ -1,0 +1,55 @@
+{
+  "interfaces": [
+    "rewrite",
+    "patch"
+  ],
+  "model_tag": "qwen25_7b_bf16_free",
+  "probe": "study2_quantization_control",
+  "reader_model": "gemma3:12b-it-q4_K_M",
+  "reader_tag": "gemma3_12b_q4",
+  "results": {
+    "patch": {
+      "Delta_tot": {
+        "ci_high_pp": 12.0,
+        "ci_low_pp": -24.0,
+        "point_pp": -6.0
+      },
+      "F_tgt": {
+        "ci_high_pp": 22.0,
+        "ci_low_pp": -14.0,
+        "point_pp": 4.0
+      },
+      "G_sem": {
+        "ci_high_pp": 24.0,
+        "ci_low_pp": -6.0,
+        "point_pp": 10.0
+      },
+      "g1_y_sem": 19,
+      "g1_z_tgt": 32,
+      "g3_y_sem": 14,
+      "g3_z_tgt": 30
+    },
+    "rewrite": {
+      "Delta_tot": {
+        "ci_high_pp": -16.0,
+        "ci_low_pp": -50.0,
+        "point_pp": -34.0
+      },
+      "F_tgt": {
+        "ci_high_pp": 22.0,
+        "ci_low_pp": -10.0,
+        "point_pp": 6.0
+      },
+      "G_sem": {
+        "ci_high_pp": 56.0,
+        "ci_low_pp": 24.0,
+        "point_pp": 40.0
+      },
+      "g1_y_sem": 31,
+      "g1_z_tgt": 41,
+      "g3_y_sem": 11,
+      "g3_z_tgt": 38
+    }
+  },
+  "updater_model": "Qwen/Qwen2.5-7B-Instruct (bf16)"
+}

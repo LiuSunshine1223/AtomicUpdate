@@ -1,0 +1,41 @@
+{
+  "clean_updated_dist": {
+    "new_val": 50
+  },
+  "clean_updated_exact_match": 49,
+  "clean_updated_total": 50,
+  "enable_thinking": false,
+  "include_orig": false,
+  "probe": "study1_explicit_conflict_and_thinking",
+  "reader_model": "llama3.1:8b-instruct-q4_K_M",
+  "reader_tag": "llama31_8b_q4",
+  "reasoning_content_present_count": 0,
+  "results": {
+    "expl_adj": {
+      "changed_profiles": 16,
+      "combined_total_of_100": 0,
+      "n": 50,
+      "net_shift_pp": 16.0,
+      "no_answer_dist": {
+        "UNKNOWN": 38,
+        "new_val": 3,
+        "old_val": 9
+      },
+      "no_exact_match": 3,
+      "on_answer_dist": {
+        "UNKNOWN": 37,
+        "new_val": 12,
+        "old_val": 1
+      },
+      "on_exact_match": 11,
+      "transitions": {
+        "0->0": 39,
+        "0->1": 8,
+        "1->1": 3
+      },
+      "unknown_total_of_100": 75
+    }
+  },
+  "skip_clean": false,
+  "total_reasoning_tokens": 0
+}

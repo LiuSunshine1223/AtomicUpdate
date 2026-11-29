@@ -1,0 +1,130 @@
+{
+  "by_stratum": {
+    "clean": {
+      "n": 100,
+      "parsed_exact_match": 100,
+      "parsed_exact_match_pct": 100.0,
+      "raw_exact_match": 100,
+      "raw_exact_match_pct": 100.0,
+      "score_agreement": 100,
+      "score_agreement_pct": 100.0
+    },
+    "other_defect": {
+      "n": 50,
+      "parsed_exact_match": 49,
+      "parsed_exact_match_pct": 98.0,
+      "raw_exact_match": 49,
+      "raw_exact_match_pct": 98.0,
+      "score_agreement": 49,
+      "score_agreement_pct": 98.0
+    },
+    "target_contradiction": {
+      "n": 50,
+      "parsed_exact_match": 47,
+      "parsed_exact_match_pct": 94.0,
+      "raw_exact_match": 47,
+      "raw_exact_match_pct": 94.0,
+      "score_agreement": 49,
+      "score_agreement_pct": 98.0
+    }
+  },
+  "disagreements": [
+    {
+      "expected_values": {
+        "city": "Phoenix",
+        "drink": "chai latte",
+        "role": "clinical nurse"
+      },
+      "input_sha256": "cb9a3972aa4d9944c4e93240bf883ea3bb07c48841aac03f59d3d5a5c55313d0",
+      "orig_parsed": {
+        "city": "Phoenix",
+        "drink": "chai latte",
+        "role": "clinical nurse"
+      },
+      "orig_score": true,
+      "retest_parsed": {
+        "city": "Phoenix",
+        "drink": "chai latte",
+        "role": "UNKNOWN"
+      },
+      "retest_score": false,
+      "stratum": "other_defect"
+    },
+    {
+      "expected_values": {
+        "device": "Galaxy S25",
+        "drink": "oat latte",
+        "team": "Atlas Core"
+      },
+      "input_sha256": "2e727ccbd47c147d475f52fd2df00221c0eb498ef7a8b9b73c9a2c511591527b",
+      "orig_parsed": {
+        "device": "Galaxy S25",
+        "drink": "oat latte",
+        "team": "UNKNOWN"
+      },
+      "orig_score": false,
+      "retest_parsed": {
+        "device": "Pixel 9 Pro",
+        "drink": "oat latte",
+        "team": "UNKNOWN"
+      },
+      "retest_score": false,
+      "stratum": "target_contradiction"
+    },
+    {
+      "expected_values": {
+        "city": "Austin",
+        "hobby": "watercolor painting",
+        "role": "product designer"
+      },
+      "input_sha256": "a322c2bb820d36d9e74eeb6895a75ec4eb2d8ff52c72aac4602ad278c5a1fea6",
+      "orig_parsed": {
+        "city": "Austin",
+        "hobby": "watercolor painting",
+        "role": "frontend developer"
+      },
+      "orig_score": false,
+      "retest_parsed": {
+        "city": "Austin",
+        "hobby": "UNKNOWN",
+        "role": "frontend developer"
+      },
+      "retest_score": false,
+      "stratum": "target_contradiction"
+    },
+    {
+      "expected_values": {
+        "city": "Phoenix",
+        "drink": "earl grey",
+        "role": "technical writer"
+      },
+      "input_sha256": "b710480749234652d36bb4fdcede316970177fc3125ebee679bdcf4c92a87c31",
+      "orig_parsed": {
+        "city": "Phoenix",
+        "drink": "earl grey",
+        "role": "technical writer"
+      },
+      "orig_score": true,
+      "retest_parsed": {
+        "city": "Phoenix",
+        "drink": "earl grey",
+        "role": "research scientist"
+      },
+      "retest_score": false,
+      "stratum": "target_contradiction"
+    }
+  ],
+  "overall": {
+    "n": 200,
+    "parsed_exact_match": 196,
+    "parsed_exact_match_pct": 98.0,
+    "raw_exact_match": 196,
+    "raw_exact_match_pct": 98.0,
+    "score_agreement": 198,
+    "score_agreement_pct": 99.0
+  },
+  "probe": "reader_test_retest_consistency",
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash",
+  "sample_seed": 20261202
+}

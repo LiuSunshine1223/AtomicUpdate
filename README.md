@@ -1,6 +1,6 @@
 # AtomicUpdate
 
-Code and experimental records for **Evaluating LLM Memory Updates: State Checks and Downstream Profile Accuracy**.
+Code and experimental records for **When Answer Accuracy Masks Failed Memory Updates** (extending AtomicUpdate v1.0.0).
 
 The project studies how fact grouping and edit interfaces affect LLM memory updates, and how strict state checks and downstream profile matching change estimated configuration effects. Manuscript LaTeX sources are maintained separately.
 
@@ -47,12 +47,31 @@ python -B scripts/exp4_profile/analyze_profile_audit.py --check
 python -B scripts/exp4_profile/followup/reader_followup.py analyze --check
 python -B scripts/exp5_validation/analyze_validation.py --check
 python -B scripts/exp5_validation/order_check.py --check
-# The following five checks require the follow-up record directories listed below.
+# The following checks verify the v2.0.0 follow-up, Study 2 dual-reader, revision probe, and 200-row human audit records.
 python -B scripts/exp4_profile/analyze_semantic_tier.py --check
 python -B scripts/exp4_profile/followup_strong_readers/run_strong_readers.py analyze --reader-tag deepseek_flash --check
 python -B scripts/exp4_profile/followup_strong_readers/run_strong_readers.py analyze --reader-tag gemma3_12b_q4 --check
 python -B scripts/exp6_natural_blocks/run_natural_blocks.py qualify-reader --batch-tag formal_g3 --reader-tag deepseek_flash --check
 python -B scripts/exp6_natural_blocks/run_natural_blocks.py analyze --batch-tag formal_g3 --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_natural_blocks.py qualify-reader --batch-tag formal_g3 --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_natural_blocks.py analyze --batch-tag formal_g3 --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_revision_probes.py order-controls --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_revision_probes.py order-controls --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_revision_probes.py order-controls --reader-tag llama31_8b_q4 --check
+python -B scripts/exp6_natural_blocks/run_revision_probes.py reader-retest --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_revision_probes.py reader-retest --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/verify_human_audit_200.py --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py conflict-prompt --reader-tag llama31_8b_q4 --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py conflict-prompt --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py conflict-prompt --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py conflict-prompt --reader-tag deepseek_flash_thinking --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py study2-all6 --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py study2-all6 --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_natural_blocks.py analyze --batch-tag stress_g6 --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py quant-control --model-tag qwen25_7b_bf16_free --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py quant-control --model-tag qwen25_7b_bf16_free --reader-tag gemma3_12b_q4 --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py quant-control --model-tag qwen25_7b_bf16_oracle --reader-tag deepseek_flash --check
+python -B scripts/exp6_natural_blocks/run_round2_probes.py quant-control --model-tag qwen25_7b_bf16_oracle --reader-tag gemma3_12b_q4 --check
 ```
 
 On Linux or macOS, use `unset ATOMICUPDATE_OUTPUT_ROOT` in place of `Remove-Item`; the Python commands are identical. `--check` recomputes analyses in memory and verifies saved values, counts, and input hashes without model calls or file writes. The final analysis summary reports `files_written: 0`.
@@ -87,7 +106,7 @@ The main profile study contains 1,050/1,200 strict passes and 1,103/1,200 primar
 
 The second reader scores 94/100 on the stale-g3 control, below its 95/100 gate, so its analyses remain exploratory. Constructed contradictions yield 6/50 exact matches in New-to-Old order and 42/50 after an adjacent Old-to-New swap; both states remain contradictory. Exact matching does not establish global correctness or unique, noncontradictory support. Findings are limited to the recorded synthetic tasks, models, reader, and constructions.
 
-The semantic endpoint and additional reader records are under `outputs/exp4_profile/semantic_tier/` and `outputs/exp4_profile/followup_strong_readers/`. The formal sequential-edit batch is under `outputs/exp6_natural_blocks/formal_g3/`, with paired reader qualification, raw updater and reader responses, and audit records. The `pilot_g3` and `pilot_v2_check` directories preserve the pilot runs under their recorded protocols.
+The semantic endpoint and additional reader records are under `outputs/exp4_profile/semantic_tier/` and `outputs/exp4_profile/followup_strong_readers/`. The formal sequential-edit batch is under `outputs/exp6_natural_blocks/formal_g3/`, with paired reader qualification, raw updater and reader responses, and audit records. The `pilot_g3` and `pilot_v2_check` directories preserve the pilot runs under their recorded protocols. The frozen deterministic scorer outputs in `analysis_deepseek_flash.json` preserve the pre-audit Qwen free `g=3`/Rewrite Step-3 count (`13/50`); `outputs/exp6_natural_blocks/formal_g3/revision_probes/human_audit_200/audit_200_summary.json` (verified via `verify_human_audit_200.py --check`) records the single audit-confirmed false positive applied in Table 2 of the manuscript (`13->12/50`, `G_sem` `+10->+12 pp [-8, 30]` under the main `run_natural_blocks.py` bootstrap setup with `BOOTSTRAP_SEED=20261124`; the separate `study2_all6` probe bootstrap setup yields `[-6, 32]` for the same row).
 
 ## Figures
 
@@ -121,11 +140,13 @@ These commands make no model calls. Omitting `--output-dir` writes to the corres
 
 ## Models and configuration
 
-Weights are managed separately by local Ollama. Model tags are:
+Local open-weight models are managed separately by Ollama, and the API follow-up/Study 2 runs use the DeepSeek OpenAI-compatible endpoint (`DEEPSEEK_API_KEY`, thinking disabled). Model identifiers are:
 
-- `llama3.1:8b-instruct-q4_K_M`
-- `qwen2.5:7b-instruct-q4_K_M`
-- `gemma3:12b-it-q4_K_M`
+- `llama3.1:8b-instruct-q4_K_M` (Ollama)
+- `qwen2.5:7b-instruct-q4_K_M` (Ollama)
+- `gemma3:12b-it-q4_K_M` (Ollama)
+- `deepseek-flash` (DeepSeek API via `atomic_memory/openai_backend.py`; thinking disabled by default, with a thinking-enabled Study 1 conflict-abstention ablation)
+- `Qwen/Qwen2.5-7B-Instruct` (native unquantized `torch.bfloat16` via `scripts/exp6_natural_blocks/run_quant_bf16.py` for the Study 2 quantization control)
 
 Consult batch manifests for checkpoint digests, Ollama versions, prompts, schemas, and generation settings. Matching tags do not guarantee matching digests, and fixed seeds do not guarantee identical outputs across environments.
 

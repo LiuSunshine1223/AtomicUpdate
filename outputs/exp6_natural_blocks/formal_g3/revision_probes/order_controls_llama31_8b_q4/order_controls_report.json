@@ -1,0 +1,52 @@
+{
+  "probe": "study1_order_distance_and_timestamp_controls",
+  "reader_model": "llama3.1:8b-instruct-q4_K_M",
+  "reader_tag": "llama31_8b_q4",
+  "results": {
+    "separated": {
+      "changed_profiles": 39,
+      "n": 50,
+      "net_shift_pp": 66.0,
+      "no_answer_dist": {
+        "new_val": 10,
+        "old_val": 39,
+        "other_or_both": 1
+      },
+      "no_exact_match": 9,
+      "on_answer_dist": {
+        "new_val": 42,
+        "old_val": 8
+      },
+      "on_exact_match": 42,
+      "transitions": {
+        "0->0": 5,
+        "0->1": 36,
+        "1->0": 3,
+        "1->1": 6
+      }
+    },
+    "timestamped": {
+      "changed_profiles": 25,
+      "n": 50,
+      "net_shift_pp": 32.0,
+      "no_answer_dist": {
+        "UNKNOWN": 1,
+        "new_val": 23,
+        "old_val": 26
+      },
+      "no_exact_match": 23,
+      "on_answer_dist": {
+        "UNKNOWN": 7,
+        "new_val": 39,
+        "old_val": 4
+      },
+      "on_exact_match": 39,
+      "transitions": {
+        "0->0": 9,
+        "0->1": 18,
+        "1->0": 2,
+        "1->1": 21
+      }
+    }
+  }
+}

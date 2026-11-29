@@ -1,0 +1,45 @@
+{
+  "by_stratum": {
+    "clean": {
+      "n": 100,
+      "parsed_exact_match": 100,
+      "parsed_exact_match_pct": 100.0,
+      "raw_exact_match": 100,
+      "raw_exact_match_pct": 100.0,
+      "score_agreement": 100,
+      "score_agreement_pct": 100.0
+    },
+    "other_defect": {
+      "n": 50,
+      "parsed_exact_match": 50,
+      "parsed_exact_match_pct": 100.0,
+      "raw_exact_match": 50,
+      "raw_exact_match_pct": 100.0,
+      "score_agreement": 50,
+      "score_agreement_pct": 100.0
+    },
+    "target_contradiction": {
+      "n": 50,
+      "parsed_exact_match": 50,
+      "parsed_exact_match_pct": 100.0,
+      "raw_exact_match": 50,
+      "raw_exact_match_pct": 100.0,
+      "score_agreement": 50,
+      "score_agreement_pct": 100.0
+    }
+  },
+  "disagreements": [],
+  "overall": {
+    "n": 200,
+    "parsed_exact_match": 200,
+    "parsed_exact_match_pct": 100.0,
+    "raw_exact_match": 200,
+    "raw_exact_match_pct": 100.0,
+    "score_agreement": 200,
+    "score_agreement_pct": 100.0
+  },
+  "probe": "reader_test_retest_consistency",
+  "reader_model": "gemma3:12b-it-q4_K_M",
+  "reader_tag": "gemma3_12b_q4",
+  "sample_seed": 20261202
+}

@@ -1,0 +1,56 @@
+{
+  "clean_updated_dist": {
+    "new_val": 50
+  },
+  "clean_updated_exact_match": 50,
+  "clean_updated_total": 50,
+  "enable_thinking": true,
+  "include_orig": true,
+  "probe": "study1_explicit_conflict_and_thinking",
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash_thinking",
+  "reasoning_content_present_count": 197,
+  "results": {
+    "expl_adj": {
+      "changed_profiles": 1,
+      "combined_total_of_100": 0,
+      "n": 50,
+      "net_shift_pp": 0.0,
+      "no_answer_dist": {
+        "UNKNOWN": 50
+      },
+      "no_exact_match": 0,
+      "on_answer_dist": {
+        "UNKNOWN": 50
+      },
+      "on_exact_match": 0,
+      "transitions": {
+        "0->0": 50
+      },
+      "unknown_total_of_100": 100
+    },
+    "orig_adj": {
+      "changed_profiles": 3,
+      "combined_total_of_100": 1,
+      "n": 50,
+      "net_shift_pp": 4.0,
+      "no_answer_dist": {
+        "UNKNOWN": 50
+      },
+      "no_exact_match": 0,
+      "on_answer_dist": {
+        "UNKNOWN": 47,
+        "combined": 1,
+        "new_val": 2
+      },
+      "on_exact_match": 2,
+      "transitions": {
+        "0->0": 48,
+        "0->1": 2
+      },
+      "unknown_total_of_100": 97
+    }
+  },
+  "skip_clean": false,
+  "total_reasoning_tokens": 32377
+}

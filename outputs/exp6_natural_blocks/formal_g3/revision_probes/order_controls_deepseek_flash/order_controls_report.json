@@ -1,0 +1,44 @@
+{
+  "probe": "study1_order_distance_and_timestamp_controls",
+  "reader_model": "deepseek-flash",
+  "reader_tag": "deepseek_flash",
+  "results": {
+    "separated": {
+      "changed_profiles": 48,
+      "n": 50,
+      "net_shift_pp": 92.0,
+      "no_answer_dist": {
+        "new_val": 2,
+        "old_val": 48
+      },
+      "no_exact_match": 2,
+      "on_answer_dist": {
+        "new_val": 48,
+        "old_val": 2
+      },
+      "on_exact_match": 48,
+      "transitions": {
+        "0->0": 1,
+        "0->1": 47,
+        "1->0": 1,
+        "1->1": 1
+      }
+    },
+    "timestamped": {
+      "changed_profiles": 0,
+      "n": 50,
+      "net_shift_pp": 0.0,
+      "no_answer_dist": {
+        "new_val": 50
+      },
+      "no_exact_match": 50,
+      "on_answer_dist": {
+        "new_val": 50
+      },
+      "on_exact_match": 50,
+      "transitions": {
+        "1->1": 50
+      }
+    }
+  }
+}
